@@ -1,0 +1,297 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+
+body{
+    background:#eeeeee;
+    text-align:center;
+}
+
+h1{
+    font-size:40px;
+    padding-top:30px;
+    padding-bottom:25px;
+}
+
+.cards{
+    width:95%;
+    margin:auto;
+    padding-bottom:30px;
+}
+
+.card{
+    width:150px;
+    height:150px;
+    display:inline-block;
+    margin:10px;
+    padding-top:35px;
+    font-size:70px;
+    color:white;
+    border:5px solid black;
+    vertical-align:top;
+    transition:0.4s;
+}
+.card:hover{
+    background:transparent;
+}
+
+.one{
+    background:violet;
+    border-radius:50%;
+}
+
+.two{
+    background:gray;
+    border-radius:20px;
+}
+
+.three{
+    background:green;
+    border-radius:50%;
+}
+
+.four{
+    background:maroon;
+    border-style:double;
+    border-width:15px;
+}
+
+.five{
+    background:seagreen;
+    border-radius:20px 50px 20px 50px;
+}
+
+.six{
+    background:orange;
+    border-radius:50px 0px 50px 0px;
+}
+
+.seven{
+    background:blue;
+    border-radius:75px;
+}
+
+.eight{
+    background:deeppink;
+    border-radius:0px 40px 0px 40px;
+}
+
+.nine{
+    background:purple;
+    border-style:dotted;
+    border-width:10px;
+}
+
+.ten{
+    background:red;
+    border-radius:40px 10px 40px 10px;
+}
+
+.eleven{
+    background:goldenrod;
+    box-shadow:10px 10px 0px black;
+}
+
+.twelve{
+    background:skyblue;
+    border-radius:50%;
+}
+
+.thirteen{
+    background:brown;
+    border-radius:30px;
+}
+
+.fourteen{
+    background:darkgreen;
+    border-radius:50%;
+}
+
+.fifteen{
+    background:darkred;
+    border-style:double;
+    border-width:15px;
+}
+
+.sixteen{
+    background:teal;
+    border-radius:40px 10px 40px 10px;
+}
+
+.seventeen{
+    background:orange;
+    border-radius:50px 0px 50px 0px;
+}
+
+.eighteen{
+    background:royalblue;
+    border-radius:75px;
+}
+
+.nineteen{
+    background:hotpink;
+    border-radius:0px 40px 0px 40px;
+}
+
+.twenty{
+    background:purple;
+    border-style:dotted;
+    border-width:10px;
+}
+
+.twentyone{
+    background:crimson;
+    border-radius:40px 10px 40px 10px;
+}
+
+.twentytwo{
+    background:goldenrod;
+    box-shadow:10px 10px 0px black;
+}
+
+.twentythree{
+    background:skyblue;
+    border-radius:50%;
+}
+
+.twentyfour{
+    background:brown;
+    border-radius:30px;
+}
+
+.twentyfive{
+    background:green;
+    border-radius:50%;
+}
+
+.twentysix{
+    background:maroon;
+    border-style:double;
+    border-width:15px;
+}
+
+.twentyseven{
+    background:seagreen;
+    border-radius:40px 10px 40px 10px;
+}
+
+.twentyeight{
+    background:orange;
+    border-radius:50px 0px 50px 0px;
+}
+
+.twentynine{
+    background:blue;
+    border-radius:75px;
+}
+
+.thirty{
+    background:deeppink;
+    border-radius:0px 40px 0px 40px;
+}
+
+.thirtyone{
+    background:purple;
+    border-style:dotted;
+    border-width:10px;
+}
+
+.thirtytwo{
+    background:red;
+    border-radius:40px 10px 40px 10px;
+}
+
+.thirtythree{
+    background:goldenrod;
+    box-shadow:10px 10px 0px black;
+}
+
+.thirtyfour{
+    background:skyblue;
+    border-radius:50%;
+}
+
+.thirtyfive{
+    background:brown;
+    border-radius:30px;
+}
+
+.thirtysix{
+    background:green;
+    border-radius:50%;
+}
+
+.thirtyseven{
+    background:maroon;
+    border-style:double;
+    border-width:15px;
+}
+
+.thirtyeight{
+    background:teal;
+    border-radius:40px 10px 40px 10px;
+}
+
+.thirtynine{
+    background:orange;
+    border-radius:50px 0px 50px 0px;
+}
+
+.forty{
+    background:blue;
+    border-radius:75px;
+}
+
+.fortyone{
+    background:deeppink;
+    border-radius:0px 40px 0px 40px;
+}
+
+.fortytwo{
+    background:purple;
+    border-style:dotted;
+    border-width:10px;
+}
+
+.fortythree{
+    background:red;
+    border-radius:40px 10px 40px 10px;
+}
+
+.fortyfour{
+    background:goldenrod;
+    box-shadow:10px 10px 0px black;
+}
+
+.fortyfive{
+    background:skyblue;
+    border-radius:50%;
+}
+
+.fortysix{
+    background:brown;
+    border-radius:30px;
+}
+
+.fortyseven{
+    background:green;
+    border-radius:50%;
+}
+
+.fortyeight{
+    background:maroon;
+    border-style:double;
+    border-width:15px;
+}
+
+.fortynine{
+    background:seagreen;
+    border-radius:40px 10px 40px 10px;
+}
+
+.fifty{
+    background:orange;
+    border-radius:50px 0px 50px 0px;
+}

@@ -1,0 +1,55 @@
+body {
+    background: #ffffff;
+}
+
+#heading_one {
+    text-align: center;
+    color: #000000;
+}
+
+#heading_two {
+    text-align: center;
+    color: #85a832;
+}
+
+/* Red-Class */
+.red {
+    text-align: center;
+    color: #ff0000;
+}
+
+/* Orange-ID */
+#orange {
+    text-align: center;
+    color: #ffa500;
+}
+
+/* Yellow-Class */
+.yellow {
+    text-align: center;
+    color: #ffff00;
+}
+
+/* Green-ID */
+#green {
+    text-align: center;
+    color: #008000;
+}
+
+/* Blue-Class */
+.blue {
+    text-align: center;
+    color: #0000cc;
+}
+
+/* Indigo-ID */
+#indigo {
+    text-align: center;
+    color: #3b0066;
+}
+
+/* Violet-Class */
+.violet {
+    text-align: center;
+    color: #7700cc;
+}

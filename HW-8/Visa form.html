@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Visa Application Form</title>
+</head>
+
+<body>
+
+    <form method="post">
+
+        <div align="center">
+
+            <img src="logo.png" width="70" height="70">
+
+            <h2>Government of the People's Republic of Bangladesh</h2>
+
+            <h3>Department of Immigration & Passports</h3>
+
+            <h3>Machine Readable Visa Application Form</h3>
+
+            <p>D.I.P Form-4 (Free of Cost)</p>
+
+        </div>
+
+       
+        <table width="100%" border="1">
+            <tr>
+                <td width="30%">
+                    <b>Applicant's Photograph</b><br>
+                    <input type="file" name="photo" required>
+                </td>
+                <td width="70%">
+                    <b>Instructions</b>
+                    <ul>
+                        <li>This Form Should Be Filled Up In Capital Letters. Put (✓) In Appropriate Box.</li>
+                        <li>Please Go Through The General Instructions Before Filling Up The Visa Form.</li>
+                        <li>Name of Office/ Bangladesh Mission : <input type="text" width="300px"></li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <!-- Personal information-->
+        <h2>PERSONAL DETAILS</h2>
+
+        <!--Full Name -->
+        <table width="100%" border="1">
+            <tr>
+                <td colspan="2"><b>01. Full Name (as in the passport)</b></td>
+            </tr>
+            <tr>
+                <td width="50%">First Name <br>
+				<input type="text" placeholder="First Name" width="250"></td>
+                <td width="50%">Last Name <br>
+				<input type="text" placeholder="Last Name" width="250"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <!--Permanent Address -->
+        <table width="100%" border="1">
+            <tr>
+                <td colspan="2"><b>02. Permanent address:</b></td>
+            </tr>
+            <tr>
+                <td colspan="2"><textarea rowspan="3" colspan="80"></textarea></td>
+            </tr>
+            <tr>
+                <td width="50%">Contact no: <br>
+				<input type="text" placeholder="01*********" width="250"></td>
+                <td width="50%">E-mail: <br>
+				<input type="email" placeholder="prionty@gmail.com" width="250"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table width="100%" border="1">
+            <tr>
+                <td colspan="2"><b>03. Address in Bangladesh:</b></td>
+            </tr>
+            <tr>
+                <td colspan="2"><textarea rows="3" cols="80"></textarea></td>
+            </tr>
+            <tr>
+                <td width="50%">Contact no: <br>
+				<input type="text" placeholder="01*********" width="250"></td>
+                <td width="50%">E-mail: <br>
+				<input type="email" placeholder="prionty@gmail.com" width="250"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table width="100%" border="1">
+            <tr>
+                <td width="20%"><b>04. Date of Birth:</b><br>
+				<input type="date" width="130"></td>
+                <td width="20%"><b>05. Gender:</b><br>
+                    <input type="radio" name="gender">Male
+                    <input type="radio" name="gender">Female
+                    <input type="radio" name="gender">Others
+                </td>
+                <td width="20%"><b>06. Place of Birth:</b><br><
+				input type="text" width="130"></td>
+                <td width="20%"><b>07. Present Nationality:</b><br>
+				<input type="text" placeholder="Bangladeshi" required width="130"></td>
+            </tr>
+            <tr>
+                <td><b>08. Nationality at Birth:</b><br>
+				<input type="text" placeholder="Bangladeshi" width="130"></td>
+                <td><b>09. Occupation:</b><br>
+				<input type="text" width="130"></td>
+                <td colspan="2" rowspan="2"><b>10. Marital Status:</b><br>
+                    <input type="radio" name="unmarried">Unmarried
+                    <input type="radio" name="married">Married
+                    <input type="radio" name="widow/widower">Widower/Widow
+                    <input type="radio" name="divorced">Divorced
+                    <br><br>
+                    <b>Extra Info:</b><br>
+                    <input type="text" placeholder="Any extra info" width="250">
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2"><b>Additional Details:</b><br>
+				<input type="text" placeholder="More details" width="300"></td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <!--Document details-->
+        <h2>TRAVEL DOCUMENT DETAILS</h2>
+
+        <table width="100%" border="1">
+            <tr>
+                <td width="25%"><b>11. Passport No:</b><br>
+				<input type="text" width="150"></td>
+                <td width="25%"><b>12. Type of Passport:</b><br>
+                    <select width="150">
+                        <option>Select Passport Type</option>
+                        <option>Ordinary</option>
+                        <option>Official</option>
+                        <option>Diplomatic</option>
+                    </select>
+                </td>
+                <td width="25%"><b>13. Place of Issue:</b><br>
+				<input type="text" width="150"></td>
+                <td width="25%"><b>14. Date of Issue:</b><br>
+				<input type="date" width="150"></td>
+            </tr>
+            <tr>
+                <td><b>15. Date of Expiry:</b><br>
+				<input type="date" width="150"></td>
+                <td><b>16. Date of last visit to Bangladesh:</b><br>
+				<input type="date" width="150"></td>
+                <td><b>17. Last Visa No:</b><br>
+				<input type="text" width="150"></td>
+                <td><b>18. Date of Issue:</b><br>
+				<input type="date" width="150"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><b>19. Place of Issue (Last Visa):</b><br>
+				<input type="text" width="350"></td>
+                <td colspan="2"><b>20. Date of Expiry (Last Visa):</b><br>
+				<input type="date" width="150"></td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <!-- Payment Details -->
+        <h2>PAYMENT DETAILS</h2>
+
+        <table width="100%" border="1">
+            <tr>
+                <td width="50%"><b>21. Name of the Bank and Branch:</b><br>
+				<input type="text" width="350"></td>
+                <td width="50%"><b>22. Cheque/ Bank Transfer/ Chalan/ Scroll No:</b><br>
+				<input type="text" width="350"></td>
+            </tr>
+            <tr>
+                <td><b>23. Amount deposited (Taka/US$):</b><br>
+				<input type="text" width="350"></td>
+                <td><b>24. Date:</b><br><input type="date" width="200"></td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <!-- Emergency contact details -->
+        <h2>EMERGENCY CONTACT DETAILS</h2>
+
+        <table width="100%" border="1">
+            <tr>
+                <td width="50%"><b>25. Contact Person Name:</b><br>
+				<input type="text" width="250"></td>
+                <td width="50%"><b>26. Relationship:</b><br>
+				<input type="text" width="250"></td>
+            </tr>
+            <tr>
+                <td><b>27. Mobile Number:</b><br>
+				<input type="text" width="250"></td>
+                <td><b>28. E-mail Address:</b><br>
+				<input type="email" width="250"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><b>29. Full Address:</b><br>
+				<textarea rows="3" cols="80"></textarea></td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2>DECLARATION</h2>
+
+        <table width="100%" border="1">
+            <tr>
+                <td colspan="3">
+                    <input type="checkbox" name="declear">
+                    <label>I declare that all the information provided in this form is true and correct.</label>
+                </td>
+            </tr>
+            <tr>
+                <td width="33%"><b>Applicant's Name:</b><br>
+				<input type="text" width="200"></td>
+                <td width="33%"><b>Signature:</b><br>
+				<input type="text" width="200"></td>
+                <td width="33%"><b>Date:</b><br>
+			    <input type="date" width="150"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <!-- Submit or Reset -->
+        <table align="center" border="0">
+            <tr>
+                <td align="center">
+                    <input type="submit" value="Submit" width="100">
+                </td>
+                <td align="center">
+                    <input type="reset" value="Reset" width="100">
+                </td>
+            </tr>
+        </table>
+
+    </form>
+
+</body>
+
+</html>

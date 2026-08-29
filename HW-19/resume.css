@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+body {
+    background: #eeeeee;
+    font-family: Arial, sans-serif;
+}
+
+.resume {
+    width: 900px;
+    margin: 30px auto;
+    background: white;
+}
+.left {
+    width: 38%;
+    background: #ca6858;
+    color: white;
+    padding: 30px 25px;
+}
+.photo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+.contact {
+    width: 100%;
+    margin-bottom: 25px;
+}
+.contact td {
+    padding: 8px 3px;
+    font-size: 13px;
+}
+.contact td:first-child {
+    width: 35px;
+    font-size: 17px;
+}
+.left-title {
+    background: #713b34;
+    padding: 9px 15px;
+    margin: 25px -25px 15px -25px;
+    font-size: 17px;
+}
+.left-content {
+    font-size: 13px;
+}
+.left-content p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.left-content ul {
+    padding-left: 20px;
+}
+.left-content li {
+    margin-bottom: 8px;
+}
+.right {
+    width: 62%;
+    background: white;
+    padding: 40px;
+}
+.right h1 {
+    font-size: 38px;
+    color: #713b34;
+    margin-bottom: 15px;
+}
+.job-title {
+    background: #713b34;
+    color: white;
+    width: 100%;
+    padding: 8px 15px;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+.right h2 {
+    color: #713b34;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+.paragraph {
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+.right-title {
+    background: #713b34;
+    color: white;
+    padding: 9px 15px;
+    font-size: 17px;
+    margin: 25px 0;
+}
+.experience {
+    margin-bottom: 22px;
+}
+.experience h3 {
+    color: #ca6858;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+.experience h4 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+.experience p {
+    font-size: 13px;
+}
+.activities {
+    margin-bottom: 20px;
+}
+.activities h3 {
+    color: #ca6858;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+.activities p {
+    font-size: 13px;
+    margin-left: 10px;
+    margin-bottom: 15px;
+}
+.footer {
+    background: #ca6858;
+    padding: 12px;
+    text-align: center;
+    margin-top: 25px;
+}
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 8px;
+}
+.footer a:hover {
+    color: #713b34;
+}

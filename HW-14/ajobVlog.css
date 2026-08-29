@@ -1,0 +1,136 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.blog_heading {
+    text-align: center;
+    background: #a86432;
+    padding: 15px;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.blog_card {
+    width: 700px;
+    height: auto;
+    background: #d0d0d0;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.blog_card h1 {
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.blog_card p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+}
+
+#card2 {
+    width: 700px;
+    height: auto;
+    background: #e6f3ff;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card2 h1 {
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+#card2 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+}
+
+#card4 {
+    width: 700px;
+    height: auto;
+    background: #fff0e6;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card4 h1 {
+    color: #804000;
+    margin-bottom: 8px;
+}
+
+#card4 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+}
+
+#card6 {
+    width: 700px;
+    height: auto;
+    background: #517569;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card6 h1 {
+    color: #004000;
+    margin-bottom: 8px;
+}
+
+#card6 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+}
+
+#card8 {
+    width: 700px;
+    height: auto;
+    background: #91ad61;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card8 h1 {
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+#card8 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+}
+
+#card10 {
+    width: 700px;
+    height: auto;
+    background: #f0e6ff;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card10 h1 {
+    color: #400080;
+    margin-bottom: 8px;
+}
+
+#card10 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+}

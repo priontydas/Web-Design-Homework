@@ -1,0 +1,210 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/*Logo Design for Heading*/
+.blog_heading {
+    text-align: center;
+    background: linear-gradient(135deg, #a86432, #6b3f1f);
+    padding: 25px 15px;
+    color: #fff;
+    margin-bottom: 30px;
+    font-size: 4rem;
+    font-family: Tahoma;
+    font-weight: 900;
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-color: #ffd700;
+    letter-spacing:-8px;
+    word-spacing: 10px;
+    text-transform: uppercase;
+    border-bottom: 5px solid #ffd700;
+}
+
+
+.blog_card {
+    width: 700px;
+    height: auto;
+    background: #d0d0d0;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.blog_card h1 {
+    color: #222;
+    margin-bottom: 8px;
+    font-family: Georgia;
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-color: #a86432;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    text-transform: capitalize;
+}
+
+.blog_card p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+    font-family: Arial;
+    font-style: normal;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+}
+
+/* Card 2 */
+#card2 {
+    width: 700px;
+    height: auto;
+    background: #e6f3ff;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card2 h1 {
+    color: #000000;
+    margin-bottom: 8px;
+    font-family: Courier New;
+    font-style: oblique;
+    text-decoration: overline;
+    text-decoration-color: #004080;
+    letter-spacing: 2px;
+    word-spacing: 4px;
+    text-transform: uppercase;
+}
+
+#card2 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+    font-family: Verdana;
+    line-height: 1.8;
+}
+
+/* Card 4 */
+#card4 {
+    width: 700px;
+    height: auto;
+    background: #fff0e6;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card4 h1 {
+    color: #804000;
+    margin-bottom: 8px;
+    font-family: Impact;
+    font-style: italic;
+    text-decoration: line-through;
+    text-decoration-color: #ff0000;
+    letter-spacing: -1px;
+    word-spacing: 5px;
+    text-transform: lowercase;
+}
+
+#card4 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+    font-family: Georgia;
+    line-height: 2;
+}
+
+/* Card 6 */
+#card6 {
+    width: 700px;
+    height: auto;
+    background: #517569;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card6 h1 {
+    color: #004000;
+    margin-bottom: 8px;
+    font-family: Tahoma;
+    font-style: normal;
+    text-decoration: underline overline;
+    text-decoration-color: #ffd700;
+    letter-spacing: 3px;
+    word-spacing: 6px;
+    text-transform: capitalize;
+}
+
+#card6 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+    font-family: Arial;
+    line-height: 1.6;
+}
+
+/* Card 8 */
+#card8 {
+    width: 700px;
+    height: auto;
+    background: #91ad61;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card8 h1 {
+    color: #000000;
+    margin-bottom: 8px;
+    font-family:  cursive;
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-color: #800080;
+    letter-spacing: 0px;
+    word-spacing: 8px;
+    text-transform: uppercase;
+}
+
+#card8 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+    font-family: Georgia;
+    line-height: 1.9;
+}
+
+/* Card 10 */
+#card10 {
+    width: 700px;
+    height: auto;
+    background: #f0e6ff;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#card10 h1 {
+    color: #400080;
+    margin-bottom: 8px;
+    font-family: Trebuchet MS;
+    font-style: oblique;
+    text-decoration: overline underline;
+    text-decoration-color: #ff6600;
+    letter-spacing: 4px;
+    word-spacing: 2px;
+    text-transform: lowercase;
+}
+
+#card10 p {
+    margin-top: 12px;
+    color: #333;
+    text-align: justify;
+    font-family: monospace;
+    line-height: 1.7;
+}

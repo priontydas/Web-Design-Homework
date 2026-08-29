@@ -1,0 +1,93 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+
+body{
+    background:#061d5c;
+}
+
+nav{
+    width:90%;
+    height:60px;
+    margin:auto;
+    background:white;
+}
+
+.logo{
+    display:inline-block;
+    padding-left:20px;
+    color:#061d5c;
+}
+
+.nav_items{
+    display:inline-block;
+    margin-left:700px;
+}
+
+.nav_items ul{
+    display:inline-block;
+}
+
+.nav_items ul li{
+    list-style-type:none;
+    display:inline-block;
+}
+
+.nav_items ul li a{
+    text-decoration:none;
+    color:#061d5c;
+    font-size:15px;
+    padding-left:20px;
+}
+
+.hero{
+    width:90%;
+    height:600px;
+    margin:auto;
+    background:#fff8e8;
+    background-image:url("picture.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+}
+
+.hero_text{
+    display:inline-block;
+    width:50%;
+    padding-top:180px;
+    padding-left:50px;
+}
+
+.hero_text h1{
+    font-family:Georgia;
+    font-size:45px;
+    color:#061d5c;
+    letter-spacing:1px;
+}
+
+.hero_text h1 span{
+    text-decoration:underline;
+}
+
+.hero_text p{
+    color:#555;
+    font-size:15px;
+    padding-top:20px;
+}
+
+.hero_image{
+    display:inline-block;
+    width:35%;
+}
+
+.hero_image img{
+    width:450px;
+}
+.hero_text h1::before{
+    content:"🎯";
+}
+
+.hero_text p::before{
+    content:"💻";
+}
